@@ -1,0 +1,5 @@
+# Relatorios gerados pelo script (contem nomes de servidores: nao versionar)
+NemesIIS-*.txt
+NemesIIS-*.csv
+# Lista real de servidores do cliente
+servidores.txt

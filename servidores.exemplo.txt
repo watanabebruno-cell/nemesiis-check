@@ -1,0 +1,3 @@
+# Um servidor por linha (nome ou IP). Linhas com # sao ignoradas.
+SRV-AD01
+SRV-APP01
