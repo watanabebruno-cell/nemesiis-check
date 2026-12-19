@@ -207,4 +207,4 @@ Compare a versão do arquivo manualmente:
 
 ## Licença
 
-Defina a licença do projeto antes de tornar o repositório público.
+[MIT](LICENSE) — uso livre, inclusive para modificar e redistribuir. O software é fornecido "como está", sem garantias; a responsabilidade pelo uso e pela interpretação dos resultados é de quem executa.
